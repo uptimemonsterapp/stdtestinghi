@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honolulu Urgent Care Clinic | Walk-In Medical Care in Honolulu, HI</title>
+<meta name="description" content="Honolulu Urgent Care Clinic offers walk-in urgent care services in Honolulu, HI. Open 7 days a week 8:30AM-6:30PM. Treatment for injuries, illnesses, STD screening, TB testing & more.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.8/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --primary:#0a6e5c;
+  --primary-dark:#064d40;
+  --primary-light:#e8f5f1;
+  --accent:#f4a623;
+  --accent-dark:#d4891a;
+  --text:#1f2937;
+  --text-light:#6b7280;
+  --bg:#ffffff;
+  --bg-alt:#f9fafb;
+  --border:#e5e7eb;
+  --shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+  --shadow-lg:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--text);line-height:1.6;background:var(--bg)}
+h1,h2,h3,h4{font-family:'Poppins',sans-serif;font-weight:700;line-height:1.2;color:var(--primary-dark)}
+a{color:var(--primary);text-decoration:none;transition:all .3s}
+a:hover{color:var(--accent-dark)}
+img{max-width:100%;display:block}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;padding:14px 30px;border-radius:50px;font-weight:600;text-align:center;cursor:pointer;border:none;transition:all .3s;font-size:15px}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+.btn-outline:hover{background:#fff;color:var(--primary)}
+
+/* Top Bar */
+.topbar{background:var(--primary-dark);color:#fff;padding:10px 0;font-size:14px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.topbar a{color:#fff}
+.topbar a:hover{color:var(--accent)}
+.topbar-info{display:flex;gap:20px;flex-wrap:wrap}
+.topbar-info span{display:flex;align-items:center;gap:6px}
+.topbar-social{display:flex;gap:12px}
+.topbar-social a{font-size:15px}
+
+/* Header */
+header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:1000}
+.header-inner{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+.logo img{height:70px;width:auto}
+nav ul{display:flex;list-style:none;gap:5px;align-items:center}
+nav a{color:var(--text);font-weight:500;padding:10px 15px;border-radius:8px;display:block}
+nav a:hover,nav a.active{color:var(--primary);background:var(--primary-light)}
+nav .dropdown{position:relative}
+nav .dropdown-menu{position:absolute;top:100%;left:0;background:#fff;min-width:240px;box-shadow:var(--shadow-lg);border-radius:10px;padding:10px 0;opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;z-index:100}
+nav .dropdown:hover .dropdown-menu{opacity:1;visibility:visible;transform:translateY(0)}
+nav .dropdown-menu a{padding:10px 20px;border-radius:0;display:block;font-size:14px}
+nav .dropdown-menu a:hover{background:var(--primary-light)}
+.hamburger{display:none;background:none;border:none;font-size:26px;color:var(--primary);cursor:pointer}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,rgba(10,110,92,.92),rgba(6,77,64,.88)),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600') center/cover;color:#fff;padding:100px 0;text-align:center}
+.hero h1{color:#fff;font-size:clamp(2rem,5vw,3.5rem);margin-bottom:20px}
+.hero p{font-size:1.2rem;max-width:750px;margin:0 auto 30px;opacity:.95}
+.hero-btns{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+
+/* Section */
+section{padding:80px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:15px}
+.section-title p{color:var(--text-light);max-width:700px;margin:0 auto;font-size:1.05rem}
+.section-title .line{width:70px;height:4px;background:var(--accent);margin:15px auto;border-radius:2px}
+
+/* Services Grid */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.service-card{background:#fff;border-radius:15px;padding:30px;box-shadow:var(--shadow);transition:all .3s;border:1px solid var(--border);position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:var(--primary);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{width:65px;height:65px;background:var(--primary-light);border-radius:15px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:28px;color:var(--primary)}
+.service-card h3{font-size:1.25rem;margin-bottom:12px}
+.service-card p{color:var(--text-light);font-size:.95rem;margin-bottom:15px}
+.service-card a.more{color:var(--primary);font-weight:600;font-size:.9rem;display:inline-flex;align-items:center;gap:5px}
+.service-card a.more:hover{color:var(--accent-dark);gap:10px}
+
+/* Why Choose */
+.why-choose{background:var(--bg-alt)}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.feature{text-align:center;padding:30px 20px}
+.feature-icon{width:80px;height:80px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:32px}
+.feature h3{font-size:1.2rem;margin-bottom:10px}
+.feature p{color:var(--text-light);font-size:.95rem}
+
+/* About Section */
+.about-section{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-content h2{font-size:2.2rem;margin-bottom:20px}
+.about-content p{margin-bottom:15px;color:var(--text-light)}
+.about-list{list-style:none;margin:20px 0}
+.about-list li{padding:8px 0;display:flex;align-items:center;gap:10px}
+.about-list li i{color:var(--primary);font-size:18px}
+
+/* CTA Banner */
+.cta-banner{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;text-align:center;padding:60px 20px}
+.cta-banner h2{color:#fff;font-size:2rem;margin-bottom:15px}
+.cta-banner p{margin-bottom:25px;font-size:1.1rem;opacity:.95}
+.cta-banner .btn-accent{font-size:1.1rem;padding:16px 40px}
+
+/* Contact */
+.contact-section{background:var(--bg-alt)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info{background:#fff;padding:40px;border-radius:15px;box-shadow:var(--shadow)}
+.contact-info h3{margin-bottom:25px;font-size:1.5rem}
+.info-item{display:flex;gap:15px;margin-bottom:25px;align-items:flex-start}
+.info-item i{width:45px;height:45px;background:var(--primary-light);color:var(--primary);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.info-item h4{font-size:1rem;margin-bottom:4px;color:var(--primary-dark)}
+.info-item p,.info-item a{color:var(--text-light);font-size:.95rem}
+.map-wrap{border-radius:15px;overflow:hidden;box-shadow:var(--shadow);height:100%;min-height:400px}
+.map-wrap iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+
+/* Contact Form */
+.contact-form{background:#fff;padding:40px;border-radius:15px;box-shadow:var(--shadow)}
+.contact-form h3{margin-bottom:25px;font-size:1.5rem}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;margin-bottom:6px;font-weight:500;font-size:.9rem}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px 15px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:.95rem;transition:border .3s}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--primary)}
+.form-group textarea{resize:vertical;min-height:120px}
+
+/* Service Detail Page */
+.service-detail{padding:80px 0}
+.service-detail-header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:80px 0 60px;text-align:center}
+.service-detail-header h1{color:#fff;font-size:clamp(2rem,4vw,2.8rem);margin-bottom:15px}
+.service-detail-header p{max-width:750px;margin:0 auto;opacity:.95;font-size:1.1rem}
+.breadcrumb{background:var(--bg-alt);padding:15px 0;border-bottom:1px solid var(--border);font-size:.9rem}
+.breadcrumb a{color:var(--text-light)}
+.breadcrumb span{color:var(--text-light);margin:0 8px}
+.service-content{display:grid;grid-template-columns:2fr 1fr;gap:40px;margin-top:40px}
+.service-main{background:#fff;padding:40px;border-radius:15px;box-shadow:var(--shadow)}
+.service-main h2{font-size:1.7rem;margin:30px 0 15px;color:var(--primary-dark)}
+.service-main h2:first-child{margin-top:0}
+.service-main p{margin-bottom:15px;color:#374151}
+.service-main ul{margin:15px 0 20px 20px;color:#374151}
+.service-main ul li{margin-bottom:8px}
+.service-main a{color:var(--primary);font-weight:600;border-bottom:1px solid var(--primary);padding-bottom:1px}
+.service-main a:hover{color:var(--accent-dark);border-color:var(--accent-dark)}
+.service-sidebar .sidebar-card{background:#fff;padding:30px;border-radius:15px;box-shadow:var(--shadow);margin-bottom:25px}
+.service-sidebar h3{font-size:1.2rem;margin-bottom:15px;color:var(--primary-dark)}
+.service-sidebar ul{list-style:none}
+.service-sidebar ul li{margin-bottom:10px}
+.service-sidebar ul li a{display:block;padding:10px 15px;background:var(--bg-alt);border-radius:8px;color:var(--text);font-size:.95rem;transition:all .3s}
+.service-sidebar ul li a:hover,.service-sidebar ul li a.active{background:var(--primary);color:#fff}
+.sidebar-cta{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:30px;border-radius:15px;text-align:center}
+.sidebar-cta h3{color:#fff;margin-bottom:10px}
+.sidebar-cta p{margin-bottom:20px;opacity:.95;font-size:.95rem}
+.sidebar-cta .btn{width:100%}
+
+/* Footer */
+footer{background:#0f1b2a;color:#cbd5e1;padding:60px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;margin-bottom:40px}
+.footer-col h4{color:#fff;margin-bottom:20px;font-size:1.1rem}
+.footer-col p{font-size:.9rem;margin-bottom:15px;line-height:1.7}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:10px}
+.footer-col ul li a{color:#cbd5e1;font-size:.9rem;transition:all .3s}
+.footer-col ul li a:hover{color:var(--accent);padding-left:5px}
+.footer-col .contact-line{display:flex;gap:10px;margin-bottom:12px;font-size:.9rem;align-items:flex-start}
+.footer-col .contact-line i{color:var(--accent);margin-top:4px}
+.social-links{display:flex;gap:10px;margin-top:15px}
+.social-links a{width:38px;height:38px;background:rgba(255,255,255,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:all .3s}
+.social-links a:hover{background:var(--accent);transform:translateY(-3px)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;text-align:center;font-size:.85rem}
+
+/* Page transitions */
+.page{display:none;animation:fadeIn .4s}
+.page.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* Responsive */
+@media(max-width:992px){
+  .about-grid,.contact-grid,.service-content{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .hamburger{display:block}
+  nav{position:fixed;top:0;right:-100%;width:80%;max-width:320px;height:100vh;background:#fff;box-shadow:-5px 0 20px rgba(0,0,0,.1);padding:80px 20px 20px;transition:right .3s;z-index:999;overflow-y:auto}
+  nav.open{right:0}
+  nav ul{flex-direction:column;align-items:stretch;gap:0}
+  nav .dropdown-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;padding-left:15px;display:none}
+  nav .dropdown.open .dropdown-menu{display:block}
+  .close-nav{position:absolute;top:20px;right:20px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--primary)}
+  .topbar-info{font-size:12px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:60px 0}
+  section{padding:50px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-info">
+      <span><i class="fas fa-map-marker-alt"></i> 1441 Kapiolani Blvd, Suite 713, Honolulu, HI 96814</span>
+      <span><i class="fas fa-clock"></i> Mon-Sun: 8:30 AM – 6:30 PM</span>
+    </div>
+    <div class="topbar-info">
+      <span><i class="fas fa-phone"></i> <a href="tel:8084705555">808-470-5555</a></span>
+      <span><i class="fas fa-envelope"></i> <a href="mailto:Hello@niuhealth.com">Hello@niuhealth.com</a></span>
+      <div class="topbar-social">
+        <a href="https://www.facebook.com/NIUHEALTH/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/niuhealthcare/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/niuhealth/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/@niuhealth714" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.tiktok.com/@niuhealthhawaii" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="container header-inner">
+    <a href="#home" class="logo" onclick="navigate('home')">
+      <img src="https://honoluluurgentcare.com/wp-content/uploads/2025/05/Honolulu-Urgent-Care-LOGO.png" alt="Honolulu Urgent Care Clinic Logo">
+    </a>
+    <button class="hamburger" onclick="toggleNav()"><i class="fas fa-bars"></i></button>
+    <nav id="mainNav">
+      
+      <ul>
+        <li><a href="#home" onclick="navigate('home')" class="nav-link active">Home</a></li>
+        <li><a href="#about" onclick="navigate('about')" class="nav-link">About</a></li>
+        <li class="dropdown">
+          <a href="#services" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)" class="nav-link">Services <i class="fas fa-chevron-down" style="font-size:10px;margin-left:4px"></i></a>
+          <div class="dropdown-menu">
+            <a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a>
+            <a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a>
+            <a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a>
+            <a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a>
+            <a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a>
+            <a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a>
+            <a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a>
+            <a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a>
+            <a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a>
+          </div>
+        </li>
+        <li><a href="#contact" onclick="navigate('contact')" class="nav-link">Contact</a></li>
+        <li><a href="tel:8084705555" class="btn btn-primary" style="margin-left:10px"><i class="fas fa-phone"></i> Call Now</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME PAGE -->
+<div id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero" style="padding-top:100px;padding-bottom:100px">
+    <div class="container">
+      <h1>Quality Urgent Care in Honolulu, Hawaii</h1>
+      <p>Walk-in medical care for non-life-threatening injuries and illnesses. No appointment needed — our experienced providers are here for you 7 days a week.</p>
+      <div class="hero-btns">
+        <a href="tel:8084705555" class="btn btn-accent"><i class="fas fa-phone"></i> Call 808-470-5555</a>
+        <a href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Urgent Care Services</h2>
+        <div class="line"></div>
+        <p>Honolulu Urgent Care Clinic provides comprehensive walk-in medical services for a wide range of conditions. Our board-certified physicians deliver fast, affordable, and compassionate care.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-head-side-virus"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/neck-pain-treatment/" target="_blank">Neck Pain Treatment</a></h3>
+          <p>Expert diagnosis and treatment for acute and chronic neck pain, including muscle strain, whiplash, and pinched nerves.</p>
+          <a href="https://honoluluurgentcare.com/neck-pain-treatment/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-eye"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank">Pink Eye / Conjunctivitis</a></h3>
+          <p>Fast treatment for red, itchy, and irritated eyes. We diagnose bacterial, viral, and allergic conjunctivitis and provide effective relief.</p>
+          <a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-lungs"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank">Pneumonia Treatment</a></h3>
+          <p>On-site diagnostics and treatment for pneumonia, including chest X-rays, lab testing, and prescription medications to help you breathe easier.</p>
+          <a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-head-side-cough"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank">Sore Throats</a></h3>
+          <p>Rapid strep testing and treatment for sore throats, tonsillitis, and throat infections. Get relief and answers the same day.</p>
+          <a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-allergies"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank">Skin Rashes</a></h3>
+          <p>Dermatology urgent care for rashes, hives, eczema, allergic reactions, and other skin conditions with prompt diagnosis and treatment.</p>
+          <a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-person-walking"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank">Sprains and Strains</a></h3>
+          <p>Sports injuries, ankle sprains, and muscle strains treated with X-rays, bracing, and personalized recovery plans.</p>
+          <a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-vial"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/std-screening/" target="_blank">STD Screening</a></h3>
+          <p>Confidential, fast, and accurate STD testing and treatment. Discreet care you can trust with same-day results available.</p>
+          <a href="https://honoluluurgentcare.com/std-screening/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank">Tuberculosis (TB) Testing</a></h3>
+          <p>TB skin testing and blood testing (QuantiFERON) for employment, school, or immigration requirements with quick results.</p>
+          <a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-toilet"></i></div>
+          <h3><a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank">Urinary Tract Infections (UTI)</a></h3>
+          <p>Same-day UTI diagnosis and treatment. We provide urinalysis, antibiotics, and relief from painful urinary symptoms.</p>
+          <a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank" class="more">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section class="why-choose">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Honolulu Urgent Care Clinic?</h2>
+        <div class="line"></div>
+        <p>We combine the convenience of walk-in care with the quality you'd expect from a top-tier medical practice in the heart of Honolulu.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon"><i class="fas fa-clock"></i></div>
+          <h3>Open 7 Days a Week</h3>
+          <p>Walk in any day from 8:30 AM to 6:30 PM. No appointment necessary — we're here when you need us most.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><i class="fas fa-user-md"></i></div>
+          <h3>Board-Certified Providers</h3>
+          <p>Our team of experienced physicians and medical professionals deliver expert urgent care you can trust.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><i class="fas fa-x-ray"></i></div>
+          <h3>On-Site Diagnostics</h3>
+          <p>In-house X-ray, lab testing, and rapid diagnostics mean faster answers and treatment — all under one roof.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon"><i class="fas fa-hand-holding-medical"></i></div>
+          <h3>Affordable, Compassionate Care</h3>
+          <p>Transparent pricing, most insurance plans accepted, and a patient-first approach to every visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800" alt="Honolulu Urgent Care Clinic facility">
+        </div>
+        <div class="about-content">
+          <h2>About Honolulu Urgent Care Clinic</h2>
+          <p>Located in the convenient Ala Moana area of Honolulu, <strong>Honolulu Urgent Care Clinic</strong> (NIU Health) is your trusted neighborhood urgent care provider. We serve residents, visitors, and workers across Oahu with high-quality medical care for non-emergency conditions.</p>
+          <p>Our modern facility at <strong>1441 Kapiolani Boulevard, Suite 713</strong> is equipped with the latest diagnostic technology, allowing our physicians to provide accurate diagnoses and effective treatment plans on the same day.</p>
+          <ul class="about-list">
+            <li><i class="fas fa-check-circle"></i> Walk-ins welcome — no appointment needed</li>
+            <li><i class="fas fa-check-circle"></i> Open every day, including weekends</li>
+            <li><i class="fas fa-check-circle"></i> Short wait times and personalized attention</li>
+            <li><i class="fas fa-check-circle"></i> Most major insurance plans accepted</li>
+            <li><i class="fas fa-check-circle"></i> Bilingual staff available</li>
+          </ul>
+          <a href="#about" onclick="navigate('about')" class="btn btn-primary">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Need to See a Doctor Today?</h2>
+      <p>Walk in or call ahead — our Honolulu urgent care team is ready to help you feel better fast.</p>
+      <a href="tel:8084705555" class="btn btn-accent"><i class="fas fa-phone"></i> Call 808-470-5555</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="page-about" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>About Honolulu Urgent Care Clinic</h1>
+      <p>Your trusted walk-in urgent care provider in the heart of Honolulu, Hawaii</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><strong>About Us</strong>
+    </div>
+  </div>
+  <section style="padding:60px 0">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="Honolulu Urgent Care Clinic team">
+        </div>
+        <div class="about-content">
+          <h2>Who We Are</h2>
+          <p><strong>Honolulu Urgent Care Clinic</strong>, part of the NIU Health family, is a premier walk-in medical clinic located in the Ala Moana district of Honolulu, Hawaii. Our mission is simple: to provide accessible, high-quality, and affordable urgent care to our community — without the long wait times of an emergency room or the hassle of scheduling a primary care appointment.</p>
+          <p>Since opening our doors, we've proudly served thousands of patients across Oahu, from local residents and students to visitors enjoying the beauty of Hawaii. Whether you're dealing with a sudden illness, a sports injury, or need routine testing like TB screening or STD testing, our compassionate team is here for you.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:60px">
+        <div class="section-title">
+          <h2>Our Mission & Values</h2>
+          <div class="line"></div>
+        </div>
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+            <h3>Patient-First Care</h3>
+            <p>Every treatment plan is tailored to you. We listen, we care, and we work with you to get you back to feeling your best.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-award"></i></div>
+            <h3>Excellence in Medicine</h3>
+            <p>Our board-certified physicians bring years of experience in emergency and urgent care medicine to every patient encounter.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <h3>Community Focused</h3>
+            <p>We're proud to be part of the Honolulu community, offering care that's accessible, affordable, and culturally sensitive.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Trust & Privacy</h3>
+            <p>Your health information is always protected. We provide confidential, discreet care for sensitive conditions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:60px;background:var(--primary-light);padding:40px;border-radius:15px">
+        <h2 style="text-align:center;margin-bottom:20px">What Makes Us Different</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:25px">
+          <div>
+            <h4 style="color:var(--primary-dark);margin-bottom:8px"><i class="fas fa-map-marker-alt" style="color:var(--primary)"></i> Prime Location</h4>
+            <p style="color:var(--text-light);font-size:.95rem">Conveniently located at 1441 Kapiolani Blvd, Suite 713 in the Ala Moana Building — easy to find with ample parking nearby.</p>
+          </div>
+          <div>
+            <h4 style="color:var(--primary-dark);margin-bottom:8px"><i class="fas fa-business-time" style="color:var(--primary)"></i> 7-Day Schedule</h4>
+            <p style="color:var(--text-light);font-size:.95rem">Open Monday through Sunday, 8:30 AM to 6:30 PM, including holidays. No appointment needed.</p>
+          </div>
+          <div>
+            <h4 style="color:var(--primary-dark);margin-bottom:8px"><i class="fas fa-microscope" style="color:var(--primary)"></i> On-Site Lab & X-Ray</h4>
+            <p style="color:var(--text-light);font-size:.95rem">Get tested and diagnosed in one visit. Our in-house diagnostics mean faster treatment and peace of mind.</p>
+          </div>
+          <div>
+            <h4 style="color:var(--primary-dark);margin-bottom:8px"><i class="fas fa-language" style="color:var(--primary)"></i> Multilingual Staff</h4>
+            <p style="color:var(--text-light);font-size:.95rem">Our diverse team speaks multiple languages to ensure every patient feels understood and comfortable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="page-contact" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Contact Honolulu Urgent Care Clinic</h1>
+      <p>We're here to help. Walk in, call, or send us a message anytime.</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><strong>Contact Us</strong>
+    </div>
+  </div>
+  <section class="contact-section" style="padding:60px 0">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Our Location</h4>
+              <p>1441 Kapiolani Boulevard, Suite 713<br>Ala Moana Building<br>Honolulu, HI 96814</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:8084705555">808-470-5555</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:Hello@niuhealth.com">Hello@niuhealth.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Monday – Sunday<br>8:30 AM – 6:30 PM</p>
+            </div>
+          </div>
+          <div style="margin-top:20px">
+            <h4 style="margin-bottom:10px">Follow Us</h4>
+            <div class="social-links" style="margin-top:0">
+              <a href="https://www.facebook.com/NIUHEALTH/" target="_blank" style="background:var(--primary);color:#fff"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/niuhealthcare/" target="_blank" style="background:var(--primary);color:#fff"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/niuhealth/" target="_blank" style="background:var(--primary);color:#fff"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://www.youtube.com/@niuhealth714" target="_blank" style="background:var(--primary);color:#fff"><i class="fab fa-youtube"></i></a>
+              <a href="https://www.tiktok.com/@niuhealthhawaii" target="_blank" style="background:var(--primary);color:#fff"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <form onsubmit="event.preventDefault();alert('Thank you! We will contact you soon.');this.reset();">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="(808) 000-0000">
+            </div>
+            <div class="form-group">
+              <label>Reason for Visit</label>
+              <select>
+                <option>General Inquiry</option>
+                <option>Neck Pain</option>
+                <option>Pink Eye</option>
+                <option>Pneumonia</option>
+                <option>Sore Throat</option>
+                <option>Skin Rash</option>
+                <option>Sprain/Strain</option>
+                <option>STD Screening</option>
+                <option>TB Testing</option>
+                <option>UTI</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message *</label>
+              <textarea required placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top:50px">
+        <h2 style="text-align:center;margin-bottom:25px">Find Us in Ala Moana</h2>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4409.028016542203!2d-157.8552736!3d21.313336000000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c006d303cea8935%3A0x6d23aaedc1795848!2sHonolulu%20Urgent%20Care%20Clinic%20-%20NIU%20Health!5e1!3m2!1sen!2sus!4v1758815374710!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICE PAGES -->
+<!-- Neck Pain -->
+<div id="page-neck-pain" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Neck Pain Treatment in Honolulu</h1>
+      <p>Fast, effective relief for neck pain from Honolulu's trusted urgent care experts</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Neck Pain</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Expert Neck Pain Treatment at Honolulu Urgent Care Clinic</h2>
+          <p>Neck pain is one of the most common reasons patients visit urgent care. Whether your discomfort is the result of poor posture, a sports injury, whiplash from a car accident, or an underlying medical condition, <a href="https://honoluluurgentcare.com/neck-pain-treatment/" target="_blank">neck pain treatment</a> at Honolulu Urgent Care Clinic starts with a thorough evaluation by one of our board-certified physicians.</p>
+          <p>Located in the heart of Honolulu at 1441 Kapiolani Boulevard, Suite 713, our clinic offers walk-in care seven days a week. You don't need an appointment to get the relief you deserve. Our team uses on-site diagnostics — including X-rays and physical examinations — to pinpoint the cause of your neck pain and develop a personalized treatment plan.</p>
+
+          <h2>Common Causes of Neck Pain</h2>
+          <ul>
+            <li><strong>Muscle strain</strong> from poor sleeping position or prolonged desk work</li>
+            <li><strong>Whiplash</strong> following a car accident or sports impact</li>
+            <li><strong>Herniated discs</strong> or pinched nerves in the cervical spine</li>
+            <li><strong>Poor posture</strong> — often called "tech neck" from phone and computer use</li>
+            <li><strong>Arthritis</strong> and degenerative changes in the neck joints</li>
+            <li><strong>Stress and tension</strong> leading to chronic muscle tightness</li>
+          </ul>
+
+          <h2>Our Neck Pain Treatment Approach</h2>
+          <p>At Honolulu Urgent Care Clinic, we take a comprehensive approach to treating neck pain. After a detailed medical history and physical exam, your provider may recommend:</p>
+          <ul>
+            <li>Prescription-strength anti-inflammatory medications</li>
+            <li>Muscle relaxants for acute spasms</li>
+            <li>Physical therapy referrals and home exercise guidance</li>
+            <li>Cervical collar or brace when appropriate</li>
+            <li>On-site X-rays to rule out fractures or structural issues</li>
+            <li>Referral to a specialist if advanced imaging or intervention is needed</li>
+          </ul>
+
+          <h2>When to Seek Urgent Care for Neck Pain</h2>
+          <p>While many cases of neck pain can be managed at home, you should visit an urgent care clinic if you experience:</p>
+          <ul>
+            <li>Severe pain following an injury or fall</li>
+            <li>Numbness, tingling, or weakness in your arms or hands</li>
+            <li>Pain that radiates down your shoulder or arm</li>
+            <li>Neck stiffness accompanied by fever or headache</li>
+            <li>Pain that doesn't improve after several days of rest</li>
+          </ul>
+          <p>Don't suffer in silence. Walk in to <a href="https://honoluluurgentcare.com/neck-pain-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> today and let our experienced team help you get back to your normal routine.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Need Neck Pain Relief?</h3>
+            <p>Walk in today — no appointment needed. Open 7 days a week.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')" class="active">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h3>Clinic Hours</h3>
+            <p style="color:var(--text-light);font-size:.95rem">Monday – Sunday<br><strong>8:30 AM – 6:30 PM</strong></p>
+            <p style="margin-top:10px;color:var(--text-light);font-size:.9rem"><i class="fas fa-map-marker-alt" style="color:var(--primary)"></i> 1441 Kapiolani Blvd, Suite 713, Honolulu, HI 96814</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Pink Eye -->
+<div id="page-pink-eye" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Pink Eye & Conjunctivitis Treatment in Honolulu</h1>
+      <p>Same-day diagnosis and treatment for red, irritated, and contagious eye infections</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Pink Eye</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Fast Pink Eye Treatment at Honolulu Urgent Care</h2>
+          <p>Waking up with red, itchy, crusty eyes? You may have conjunctivitis — commonly known as pink eye. This highly contagious condition affects people of all ages and requires prompt diagnosis to prevent spreading to family members, classmates, or coworkers. At <a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank">Honolulu Urgent Care Clinic</a>, our physicians provide same-day evaluation and effective <a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank">pink eye treatment</a> so you can get relief fast.</p>
+          <p>Our walk-in clinic in Ala Moana is open seven days a week, making it easy to get the care you need without waiting for a primary care appointment.</p>
+
+          <h2>Types of Conjunctivitis We Treat</h2>
+          <ul>
+            <li><strong>Viral conjunctivitis</strong> — often associated with colds; usually clears on its own but may need supportive care</li>
+            <li><strong>Bacterial conjunctivitis</strong> — requires prescription antibiotic eye drops or ointment</li>
+            <li><strong>Allergic conjunctivitis</strong> — triggered by pollen, dust, or pet dander; treated with antihistamines</li>
+            <li><strong>Irritant conjunctivitis</strong> — caused by chemicals, smoke, or chlorine exposure</li>
+          </ul>
+
+          <h2>Symptoms of Pink Eye</h2>
+          <ul>
+            <li>Redness in one or both eyes</li>
+            <li>Itchy or gritty feeling</li>
+            <li>Discharge that forms a crust overnight</li>
+            <li>Excessive tearing</li>
+            <li>Sensitivity to light</li>
+            <li>Swollen eyelids</li>
+          </ul>
+
+          <h2>Our Pink Eye Treatment</h2>
+          <p>After examining your eyes and reviewing your symptoms, our provider will determine the type of conjunctivitis you have. Treatment may include:</p>
+          <ul>
+            <li>Prescription antibiotic eye drops for bacterial infections</li>
+            <li>Antihistamine drops for allergic reactions</li>
+            <li>Warm compresses and hygiene guidance for viral cases</li>
+            <li>School and work return clearance documentation</li>
+            <li>Advice on preventing spread to others</li>
+          </ul>
+          <p>Because pink eye is highly contagious, early treatment is important. Visit <a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> today for fast, professional care.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Red, Itchy Eyes?</h3>
+            <p>Walk in today for same-day pink eye treatment.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')" class="active">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Pneumonia -->
+<div id="page-pneumonia" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Pneumonia Treatment in Honolulu</h1>
+      <p>On-site diagnostics and expert treatment for pneumonia and respiratory infections</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Pneumonia</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Comprehensive Pneumonia Care</h2>
+          <p>Pneumonia is a serious lung infection that can range from mild to life-threatening. If you're experiencing persistent cough, fever, chest pain, or difficulty breathing, it's important to get evaluated right away. At <a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank">Honolulu Urgent Care Clinic</a>, we provide rapid diagnosis and effective <a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank">pneumonia treatment</a> using on-site X-rays and lab testing.</p>
+
+          <h2>Recognizing the Symptoms of Pneumonia</h2>
+          <ul>
+            <li>Persistent cough, often with phlegm</li>
+            <li>Fever, sweating, and chills</li>
+            <li>Shortness of breath or rapid breathing</li>
+            <li>Chest pain that worsens when breathing deeply</li>
+            <li>Fatigue and body aches</li>
+            <li>Nausea, vomiting, or confusion (especially in older adults)</li>
+          </ul>
+
+          <h2>How We Diagnose Pneumonia</h2>
+          <p>Our physicians use a combination of clinical evaluation and diagnostic tools to accurately diagnose pneumonia:</p>
+          <ul>
+            <li>Comprehensive physical exam and lung auscultation</li>
+            <li>On-site digital chest X-ray</li>
+            <li>Rapid respiratory viral testing</li>
+            <li>Blood work and oxygen saturation monitoring</li>
+            <li>Sputum culture when indicated</li>
+          </ul>
+
+          <h2>Pneumonia Treatment Options</h2>
+          <p>Treatment depends on the type and severity of your pneumonia. Our providers may prescribe:</p>
+          <ul>
+            <li>Oral antibiotics for bacterial pneumonia</li>
+            <li>Antiviral medications for viral causes</li>
+            <li>Prescription cough medications and bronchodilators</li>
+            <li>Supportive care including rest and hydration guidance</li>
+            <li>Hospital referral for severe cases requiring IV antibiotics or oxygen</li>
+          </ul>
+          <p>Don't wait for pneumonia to worsen. Walk in to <a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> today for fast, expert respiratory care.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Having Trouble Breathing?</h3>
+            <p>Walk in for same-day pneumonia evaluation and treatment.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')" class="active">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Sore Throats -->
+<div id="page-sore-throats" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Sore Throat Treatment in Honolulu</h1>
+      <p>Rapid strep testing and effective sore throat relief — walk in today</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Sore Throats</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Fast Sore Throat Diagnosis & Treatment</h2>
+          <p>A sore throat can be caused by anything from a common cold to strep throat — a bacterial infection that requires antibiotics to prevent serious complications. At <a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank">Honolulu Urgent Care Clinic</a>, we offer rapid in-office testing so you can get answers and <a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank">sore throat treatment</a> the same day.</p>
+
+          <h2>Common Causes of Sore Throat</h2>
+          <ul>
+            <li><strong>Strep throat</strong> — bacterial infection requiring antibiotics</li>
+            <li><strong>Viral pharyngitis</strong> — from cold or flu viruses</li>
+            <li><strong>Tonsillitis</strong> — inflammation of the tonsils</li>
+            <li><strong>Allergies</strong> and post-nasal drip</li>
+            <li><strong>Dry air</strong> or irritants (smoke, pollution)</li>
+            <li><strong>Acid reflux (GERD)</strong></li>
+          </ul>
+
+          <h2>When to Get Tested for Strep</h2>
+          <p>You should visit urgent care if your sore throat is accompanied by:</p>
+          <ul>
+            <li>High fever over 101°F</li>
+            <li>White patches or pus on the tonsils</li>
+            <li>Swollen, tender lymph nodes in the neck</li>
+            <li>Painful swallowing or difficulty eating</li>
+            <li>Sore throat lasting more than 48 hours</li>
+          </ul>
+
+          <h2>Our Sore Throat Treatment</h2>
+          <p>Our providers perform a rapid strep test in minutes. If positive, we prescribe the appropriate antibiotic. For viral causes, we offer supportive treatments including:</p>
+          <ul>
+            <li>Prescription-strength throat lozenges and sprays</li>
+            <li>Anti-inflammatory medications</li>
+            <li>Home care guidance and hydration recommendations</li>
+            <li>School/work absence documentation</li>
+          </ul>
+          <p>Get fast relief. Walk in to <a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> for professional sore throat care today.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Sore Throat Relief</h3>
+            <p>Get rapid strep testing and treatment today.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')" class="active">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Skin Rashes -->
+<div id="page-skin-rashes" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Skin Rash Treatment in Honolulu</h1>
+      <p>Expert dermatology urgent care for rashes, hives, and allergic skin reactions</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Skin Rashes</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Urgent Skin Rash Diagnosis & Treatment</h2>
+          <p>Skin rashes can be uncomfortable, unsightly, and sometimes a sign of a more serious condition. From allergic reactions and eczema to fungal infections and shingles, the team at <a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> provides fast, accurate diagnosis and effective <a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank">skin rash treatment</a> in Honolulu.</p>
+
+          <h2>Common Skin Conditions We Treat</h2>
+          <ul>
+            <li><strong>Contact dermatitis</strong> — allergic reaction to plants, chemicals, or metals</li>
+            <li><strong>Eczema (atopic dermatitis)</strong> — chronic itchy, inflamed skin</li>
+            <li><strong>Hives (urticaria)</strong> — raised, itchy welts from allergies</li>
+            <li><strong>Fungal infections</strong> — ringworm, athlete's foot, jock itch</li>
+            <li><strong>Shingles (herpes zoster)</strong> — painful blistering rash</li>
+            <li><strong>Poison ivy, oak, and sumac</strong> reactions</li>
+            <li><strong>Insect bites</strong> and stings</li>
+            <li><strong>Heat rash</strong> and sunburn</li>
+          </ul>
+
+          <h2>When to Seek Urgent Care for a Rash</h2>
+          <p>Some rashes require immediate medical attention. Visit our clinic if you experience:</p>
+          <ul>
+            <li>A rash accompanied by fever</li>
+            <li>Rapidly spreading rash or blisters</li>
+            <li>Rash with difficulty breathing or swelling (call 911)</li>
+            <li>Painful rash that doesn't improve</li>
+            <li>Signs of infection — pus, warmth, or red streaks</li>
+          </ul>
+
+          <h2>Our Treatment Approach</h2>
+          <p>Our physicians will examine your rash, review your medical history, and may perform a skin scraping or swab if needed. Treatment may include:</p>
+          <ul>
+            <li>Prescription topical steroids or antifungals</li>
+            <li>Oral antihistamines for allergic reactions</li>
+            <li>Antiviral medications for shingles</li>
+            <li>Antibiotics for infected rashes</li>
+            <li>Personalized skin care guidance</li>
+          </ul>
+          <p>Don't let a rash disrupt your life. Visit <a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank">Honolulu Urgent Care Clinic</a> for prompt, professional dermatology care.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Bothered by a Rash?</h3>
+            <p>Walk in for same-day skin rash evaluation.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')" class="active">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Sprains and Strains -->
+<div id="page-sprains-strains" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Sprains and Strains Treatment in Honolulu</h1>
+      <p>Sports injury and musculoskeletal care with on-site X-rays</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Sprains and Strains</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Expert Sprain & Strain Care</h2>
+          <p>Sprains and strains are among the most common injuries we treat at <a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank">Honolulu Urgent Care Clinic</a>. Whether you twisted your ankle playing beach volleyball, pulled a muscle at the gym, or suffered a sports injury, our team provides prompt <a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank">sprains and strains treatment</a> with on-site X-rays to rule out fractures.</p>
+
+          <h2>Sprains vs. Strains: What's the Difference?</h2>
+          <ul>
+            <li><strong>Sprains</strong> — stretching or tearing of ligaments (commonly ankles, wrists, knees)</li>
+            <li><strong>Strains</strong> — stretching or tearing of muscles or tendons (commonly back, hamstring, shoulder)</li>
+          </ul>
+
+          <h2>Common Symptoms</h2>
+          <ul>
+            <li>Pain, swelling, and bruising at the injury site</li>
+            <li>Limited range of motion or difficulty bearing weight</li>
+            <li>A "pop" sensation at the time of injury</li>
+            <li>Muscle spasms and weakness</li>
+          </ul>
+
+          <h2>Our Treatment Approach</h2>
+          <p>After a thorough examination and X-ray if needed, we create a personalized recovery plan:</p>
+          <ul>
+            <li>R.I.C.E. protocol guidance (Rest, Ice, Compression, Elevation)</li>
+            <li>Prescription-strength anti-inflammatory medications</li>
+            <li>Ankle braces, walking boots, slings, and crutches</li>
+            <li>Physical therapy referrals for rehabilitation</li>
+            <li>Work and sports injury documentation</li>
+            <li>Follow-up care to ensure proper healing</li>
+          </ul>
+          <p>Don't ignore a sports injury. Walk in to <a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank">Honolulu Urgent Care Clinic</a> today for expert musculoskeletal care.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Sports Injury?</h3>
+            <p>Walk in for X-rays and injury treatment today.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')" class="active">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- STD Screening -->
+<div id="page-std-screening" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>STD Screening in Honolulu</h1>
+      <p>Confidential, fast, and accurate sexually transmitted disease testing</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>STD Screening</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Confidential STD Testing & Treatment</h2>
+          <p>Your sexual health matters. At <a href="https://honoluluurgentcare.com/std-screening/" target="_blank">Honolulu Urgent Care Clinic</a>, we provide confidential, non-judgmental <a href="https://honoluluurgentcare.com/std-screening/" target="_blank">STD screening</a> and treatment in a private, comfortable setting. Our board-certified physicians offer comprehensive testing for a wide range of sexually transmitted infections with fast, accurate results.</p>
+
+          <h2>STDs We Test For</h2>
+          <ul>
+            <li>Chlamydia</li>
+            <li>Gonorrhea</li>
+            <li>Syphilis</li>
+            <li>HIV</li>
+            <li>Herpes (HSV-1 and HSV-2)</li>
+            <li>Trichomoniasis</li>
+            <li>Hepatitis B and C</li>
+            <li>HPV (human papillomavirus)</li>
+          </ul>
+
+          <h2>When Should You Get Tested?</h2>
+          <p>The CDC recommends regular STD screening if you:</p>
+          <ul>
+            <li>Are sexually active with new or multiple partners</li>
+            <li>Have had unprotected sex</li>
+            <li>Are experiencing symptoms like unusual discharge, sores, or burning</li>
+            <li>Are starting a new relationship</li>
+            <li>Are pregnant or planning to become pregnant</li>
+          </ul>
+
+          <h2>Our Confidential Testing Process</h2>
+          <p>We understand that STD testing can feel stressful. Our team prioritizes your privacy and comfort:</p>
+          <ul>
+            <li>Private consultation with a board-certified physician</li>
+            <li>Simple urine, blood, or swab tests</li>
+            <li>Fast, accurate lab results</li>
+            <li>Discreet treatment plans including prescription medications</li>
+            <li>Partner notification guidance</li>
+            <li>Follow-up testing when needed</li>
+          </ul>
+          <p>Take control of your sexual health. Walk in to <a href="https://honoluluurgentcare.com/std-screening/" target="_blank">Honolulu Urgent Care Clinic</a> for confidential STD screening today.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Confidential STD Testing</h3>
+            <p>Fast, discreet, and accurate results. Walk in today.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')" class="active">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Tuberculosis -->
+<div id="page-tuberculosis" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Tuberculosis (TB) Testing in Honolulu</h1>
+      <p>Fast TB skin tests and blood tests for employment, school, and immigration</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Tuberculosis (TB)</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Quick & Reliable TB Testing</h2>
+          <p>Need a TB test for your job, school enrollment, or immigration paperwork? <a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank">Honolulu Urgent Care Clinic</a> offers both TB skin tests (Mantoux/PPD) and TB blood tests (QuantiFERON-TGold) with fast results. Our <a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank">tuberculosis testing</a> services are walk-in friendly and available seven days a week.</p>
+
+          <h2>Types of TB Tests We Offer</h2>
+          <ul>
+            <li><strong>TB Skin Test (PPD/Mantoux)</strong> — A small amount of tuberculin is injected under the skin. You must return in 48-72 hours to have the results read by a healthcare professional.</li>
+            <li><strong>QuantiFERON-TB Gold Blood Test</strong> — A single-visit blood test that provides faster results without a return appointment. Ideal for people who have had a positive skin test in the past or have difficulty returning for reading.</li>
+          </ul>
+
+          <h2>Who Needs TB Testing?</h2>
+          <ul>
+            <li>Healthcare workers and hospital staff</li>
+            <li>Teachers, school employees, and students</li>
+            <li>Immigration and visa applicants</li>
+            <li>Volunteers and international travelers</li>
+            <li>People with known TB exposure</li>
+            <li>Individuals with weakened immune systems</li>
+          </ul>
+
+          <h2>What to Expect</h2>
+          <p>The TB testing process is quick and simple:</p>
+          <ul>
+            <li>Check-in at our front desk — no appointment needed</li>
+            <li>Quick consultation with our medical staff</li>
+            <li>Test administration (skin test or blood draw)</li>
+            <li>Return visit for skin test reading (if applicable) or phone results for blood test</li>
+            <li>Official documentation provided for your records</li>
+          </ul>
+          <p>Get your TB test done quickly and professionally at <a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank">Honolulu Urgent Care Clinic</a>. Walk in today.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>Need a TB Test?</h3>
+            <p>Walk in 7 days a week. No appointment needed.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')" class="active">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- UTI -->
+<div id="page-uti" class="page">
+  <div class="service-detail-header">
+    <div class="container">
+      <h1>Urinary Tract Infection (UTI) Treatment in Honolulu</h1>
+      <p>Same-day UTI diagnosis and treatment — get relief fast</p>
+    </div>
+  </div>
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="#home" onclick="navigate('home')">Home</a><span>/</span><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a><span>/</span><strong>Urinary Tract Infections</strong>
+    </div>
+  </div>
+  <section class="service-detail">
+    <div class="container">
+      <div class="service-content">
+        <div class="service-main">
+          <h2>Fast UTI Relief at Honolulu Urgent Care</h2>
+          <p>Urinary tract infections (UTIs) are painful, disruptive, and require prompt treatment to prevent complications like kidney infections. At <a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank">Honolulu Urgent Care Clinic</a>, we provide same-day <a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank">UTI diagnosis and treatment</a> with in-house urinalysis so you can start feeling better quickly.</p>
+
+          <h2>Common UTI Symptoms</h2>
+          <ul>
+            <li>Burning or pain during urination</li>
+            <li>Frequent urge to urinate, even when little comes out</li>
+            <li>Cloudy, bloody, or strong-smelling urine</li>
+            <li>Pelvic pain (especially in women)</li>
+            <li>Lower back or side pain</li>
+            <li>Fever and chills (may indicate kidney involvement)</li>
+          </ul>
+
+          <h2>Who Gets UTIs?</h2>
+          <p>UTIs can affect anyone, but they're especially common in:</p>
+          <ul>
+            <li>Women (anatomically more prone)</li>
+            <li>Older adults</li>
+            <li>People with diabetes or weakened immune systems</li>
+            <li>Those with kidney stones or urinary catheters</li>
+            <li>Pregnant women</li>
+          </ul>
+
+          <h2>Our UTI Treatment Process</h2>
+          <p>When you walk in with UTI symptoms, our team will:</p>
+          <ul>
+            <li>Perform a detailed medical history and symptom review</li>
+            <li>Conduct an in-office urinalysis for rapid results</li>
+            <li>Send a urine culture to confirm the specific bacteria</li>
+            <li>Prescribe the appropriate antibiotic</li>
+            <li>Provide pain relief recommendations</li>
+            <li>Schedule follow-up if symptoms persist</li>
+          </ul>
+          <p>Don't suffer through a UTI. Walk in to <a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank">Honolulu Urgent Care Clinic</a> today for fast, effective treatment.</p>
+        </div>
+        <aside class="service-sidebar">
+          <div class="sidebar-cta">
+            <h3>UTI Symptoms?</h3>
+            <p>Walk in today for same-day UTI testing and treatment.</p>
+            <a href="tel:8084705555" class="btn btn-accent">Call 808-470-5555</a>
+          </div>
+          <div class="sidebar-card">
+            <h3>All Services</h3>
+            <ul>
+              <li><a href="#neck-pain" onclick="navigate('neck-pain')">Neck Pain</a></li>
+              <li><a href="#pink-eye" onclick="navigate('pink-eye')">Pink Eye / Conjunctivitis</a></li>
+              <li><a href="#pneumonia" onclick="navigate('pneumonia')">Pneumonia</a></li>
+              <li><a href="#sore-throats" onclick="navigate('sore-throats')">Sore Throats</a></li>
+              <li><a href="#skin-rashes" onclick="navigate('skin-rashes')">Skin Rashes</a></li>
+              <li><a href="#sprains-strains" onclick="navigate('sprains-strains')">Sprains and Strains</a></li>
+              <li><a href="#std-screening" onclick="navigate('std-screening')">STD Screening</a></li>
+              <li><a href="#tuberculosis" onclick="navigate('tuberculosis')">Tuberculosis (TB)</a></li>
+              <li><a href="#uti" onclick="navigate('uti')" class="active">Urinary Tract Infections</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="https://honoluluurgentcare.com/wp-content/uploads/2025/05/Honolulu-Urgent-Care-LOGO.png" alt="Honolulu Urgent Care Clinic" style="height:70px;margin-bottom:20px;background:#fff;padding:8px;border-radius:8px">
+        <p>Honolulu Urgent Care Clinic (NIU Health) provides high-quality walk-in medical care in the heart of Honolulu, Hawaii. Open 7 days a week, our board-certified physicians are here to help you feel better fast.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/NIUHEALTH/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/niuhealthcare/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/niuhealth/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@niuhealth714" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@niuhealthhawaii" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" onclick="navigate('home')">Home</a></li>
+          <li><a href="#about" onclick="navigate('about')">About Us</a></li>
+          <li><a href="#contact" onclick="navigate('contact')">Contact</a></li>
+          <li><a href="#home" onclick="navigate('home');setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),100)">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="https://honoluluurgentcare.com/neck-pain-treatment/" target="_blank">Neck Pain</a></li>
+          <li><a href="https://honoluluurgentcare.com/pink-eye-conjunctivitis-treatment/" target="_blank">Pink Eye</a></li>
+          <li><a href="https://honoluluurgentcare.com/pneumonia-treatment/" target="_blank">Pneumonia</a></li>
+          <li><a href="https://honoluluurgentcare.com/sore-throats-treatment/" target="_blank">Sore Throats</a></li>
+          <li><a href="https://honoluluurgentcare.com/skin-rashes-treatment/" target="_blank">Skin Rashes</a></li>
+          <li><a href="https://honoluluurgentcare.com/sprains-and-strains/" target="_blank">Sprains & Strains</a></li>
+          <li><a href="https://honoluluurgentcare.com/std-screening/" target="_blank">STD Screening</a></li>
+          <li><a href="https://honoluluurgentcare.com/tuberculosis/" target="_blank">Tuberculosis (TB)</a></li>
+          <li><a href="https://honoluluurgentcare.com/urinary-tract-infections-uti/" target="_blank">Urinary Tract Infections</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="contact-line"><i class="fas fa-map-marker-alt"></i><span>1441 Kapiolani Boulevard, Suite 713<br>Ala Moana Building<br>Honolulu, HI 96814</span></div>
+        <div class="contact-line"><i class="fas fa-phone"></i><a href="tel:8084705555" style="color:#cbd5e1">808-470-5555</a></div>
+        <div class="contact-line"><i class="fas fa-envelope"></i><a href="mailto:Hello@niuhealth.com" style="color:#cbd5e1">Hello@niuhealth.com</a></div>
+        <div class="contact-line"><i class="fas fa-clock"></i><span>Monday – Sunday<br>8:30 AM – 6:30 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Honolulu Urgent Care Clinic — NIU Health. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function navigate(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const target=document.getElementById('page-'+page);
+  if(target){target.classList.add('active');}
+  window.scrollTo({top:0,behavior:'smooth'});
+  // Update nav active state
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  const navMap={'home':0,'about':1,'contact':3};
+  const links=document.querySelectorAll('.nav-link');
+  if(navMap[page]!==undefined && links[navMap[page]])links[navMap[page]].classList.add('active');
+  // Close mobile nav
+  document.getElementById('mainNav').classList.remove('open');
+  // Update hash
+  history.replaceState(null,null,'#'+page);
+}
+function toggleNav(){
+  document.getElementById('mainNav').classList.toggle('open');
+}
+// Handle initial hash
+window.addEventListener('load',()=>{
+  const hash=location.hash.replace('#','');
+  if(hash && document.getElementById('page-'+hash)){navigate(hash);}
+});
+// Close mobile nav on outside click
+document.addEventListener('click',(e)=>{
+  const nav=document.getElementById('mainNav');
+  const hamburger=document.querySelector('.hamburger');
+  if(nav.classList.contains('open') && !nav.contains(e.target) && !hamburger.contains(e.target)){
+    nav.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
